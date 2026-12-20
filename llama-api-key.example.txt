@@ -1,0 +1,2 @@
+把本文件复制为 llama-api-key.txt，并填入你的 llama-server 启动密钥（sk-...）。
+此文件已被 .gitignore 排除，真实密钥不会上传。
