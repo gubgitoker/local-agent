@@ -1,0 +1,19 @@
+﻿# 隐私数据（绝不上传）
+chat_history.db
+*.db
+llama-api-key.txt
+llama-api-key*.txt
+
+# 日志
+*.log
+*.log.err
+
+# 缓存
+__pycache__/
+*.pyc
+
+# 打包文件
+*.zip
+
+# 虚拟环境
+.venv/
